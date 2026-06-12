@@ -1,0 +1,151 @@
+/* ============================
+   Estilos Globais
+============================ */
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 16px;
+  margin: 20px;
+  background-color: #f9f9f9;
+  color: #111;
+}
+
+/* ============================
+   Grade da Tabela
+============================ */
+.tabela-grid {
+  display: grid;
+  grid-template-columns: repeat(18, minmax(40px, 1fr));
+  gap: 4px;
+}
+
+/* ============================
+   Elementos da Tabela
+============================ */
+.elemento {
+  width: 70px;
+  height: 65px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #000;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  outline: none;
+}
+
+.elemento:hover,
+.elemento:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  filter: brightness(1.1);
+}
+
+.elemento:focus-visible {
+  outline: 3px solid #0077b6;
+}
+
+/* ============================
+   Elementos Vazios
+============================ */
+.vazio {
+  background: transparent;
+  pointer-events: none;
+}
+
+/* ============================
+   Painel de Informações
+============================ */
+.painel-info {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* ============================
+   Número do Elemento
+============================ */
+.num {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  align-items: center;
+}
+
+.simb {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.nome {
+  font-size: 12px;
+  line-height: 1.1;
+}
+
+
+/* ============================
+   Cores por Família
+============================ */
+.metais-alcalinos { background-color: #06d9b6; }
+.metais-alcalino-terrosos { background-color: #a4f479; }
+.lantanideos { background-color: #d4838f; }
+.actinideos { background-color: #c4ffeb; }
+.metais-transicao { background-color: #c4c8c5; }
+.familia-do-boro { background-color: #faedca; }
+.familia-do-nitrogenio {background: #edd5c5;}
+.familia-do-carbono { background-color: #baafc4; }
+.familia-do-oxigenio {background-color: #2fb8ac;}
+.halogênios { background-color: #309292; }
+.gases-nobres { background-color: #046d8b; }
+
+.lantanideos {margin-top: 20px;}
+.actinideos{margin-top: 10px;}
+
+h1 {
+  text-align: center;        /* centraliza o texto */
+  width: 100%;               /* garante que ocupe toda a largura */
+  margin: 0 auto 20px auto;  /* centraliza e adiciona espaço embaixo */
+  font-size: 32px;
+  color: #111;
+}
+
+.hover-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 550px;
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  font-size: 20px;
+  display: none;   /* começa invisível */
+  z-index: 1000;
+}
+
+.hover-popup h2 {
+  font-size: 28px;
+  margin-top: 0;
+}
+
+#hoverPopup {
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  color: #000;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+  pointer-events: none;
+
+
+}
+
